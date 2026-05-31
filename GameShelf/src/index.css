@@ -1,1 +1,36 @@
 @import "tailwindcss";
+
+:root {
+  --bg-primary: #0f0f13;
+  --bg-secondary: #17171f;
+  --border-color: #27272a;
+  --text-primary: #e4e4e7;
+  --text-muted: #71717a;
+}
+
+html {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+input,
+select,
+textarea,
+button {
+  color: inherit;
+}
+
+:root.light {
+  --bg-primary: #f4f4f5;
+  --bg-secondary: #ffffff;
+  --border-color: #e4e4e7;
+  --text-primary: #18181b;
+  --text-muted: #71717a;
+}
